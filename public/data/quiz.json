@@ -1,0 +1,163 @@
+{
+  "experience": {
+    "key": "experience",
+    "q": "How much experience do you have?",
+    "options": [
+      { "v": "beginner", "label": "None yet", "hint": "I'm starting from zero" },
+      { "v": "some", "label": "A little", "hint": "I've tried it and want to step up" },
+      { "v": "experienced", "label": "Plenty", "hint": "I know what I'm doing" }
+    ]
+  },
+  "categories": [
+    {
+      "id": "3d-printing",
+      "title": "3D Printing & Fabrication",
+      "short": "3D Printing",
+      "blurb": "Printers, filament and workshop extras that turn ideas into parts.",
+      "icon": "cube",
+      "goal": {
+        "q": "What do you want to print?",
+        "options": [
+          { "v": "beginner", "label": "Just getting started", "hint": "Gadgets, gifts, learning the ropes" },
+          { "v": "cosplay", "label": "Cosplay & props", "hint": "Helmets, armour, painted pieces" },
+          { "v": "functional", "label": "Functional parts", "hint": "Brackets, car parts, replacements" },
+          { "v": "farm", "label": "Print farm", "hint": "Selling prints, running several machines" }
+        ]
+      },
+      "tiers": [
+        { "v": "starter", "label": "Starter", "hint": "Under €400" },
+        { "v": "mid", "label": "Serious", "hint": "€400 to €900" },
+        { "v": "premium", "label": "No compromises", "hint": "€900+" }
+      ],
+      "priority": {
+        "q": "What matters most?",
+        "options": [
+          { "v": "easy", "label": "It just works", "hint": "Less tinkering, more printing" },
+          { "v": "quality", "label": "Print quality", "hint": "Clean surfaces and fine detail" },
+          { "v": "strength", "label": "Strong parts", "hint": "Heat, sun and stress resistance" },
+          { "v": "cost", "label": "Low running cost", "hint": "Cheap filament and spares" }
+        ]
+      },
+      "slots": ["printer", "filament", "essential", "environment"],
+      "slotLabels": { "printer": "The printer", "filament": "Filament", "essential": "The essential extra", "environment": "Your room" },
+      "tips": {
+        "beginner": "Start with PLA and the default settings. Most first-week failures come from a dirty build plate, so wash it with dish soap.",
+        "some": "Learn to tune one setting at a time. Changing five at once tells you nothing.",
+        "experienced": "Track your cost per print (filament, power, failures). It tells you which upgrades actually pay back."
+      }
+    },
+    {
+      "id": "home-office",
+      "title": "Home Office & Desk Setup",
+      "short": "Home Office",
+      "blurb": "Monitors, chairs and input gear for serious desk work.",
+      "icon": "desk",
+      "goal": {
+        "q": "How do you use your desk?",
+        "options": [
+          { "v": "allday", "label": "Full-time remote", "hint": "Calls, email, 8 hours a day" },
+          { "v": "code", "label": "Coding & data", "hint": "Lots of text and windows" },
+          { "v": "creative", "label": "Design & photo", "hint": "Colour and detail matter" },
+          { "v": "laptop", "label": "Laptop, small space", "hint": "Kitchen table or corner desk" }
+        ]
+      },
+      "tiers": [
+        { "v": "starter", "label": "Starter", "hint": "Under €400" },
+        { "v": "mid", "label": "Serious", "hint": "€400 to €1,000" },
+        { "v": "premium", "label": "No compromises", "hint": "€1,000+" }
+      ],
+      "priority": {
+        "q": "What matters most?",
+        "options": [
+          { "v": "comfort", "label": "Comfort", "hint": "Back, neck and eyes" },
+          { "v": "productivity", "label": "Getting more done", "hint": "Screen space and speed" },
+          { "v": "value", "label": "Value", "hint": "Most improvement per euro" },
+          { "v": "space", "label": "Saving space", "hint": "Small room, tidy desk" }
+        ]
+      },
+      "slots": ["monitor", "chair", "input", "upgrade"],
+      "slotLabels": { "monitor": "Your screen", "chair": "The chair", "input": "Keyboard & mouse", "upgrade": "The upgrade" },
+      "tips": {
+        "beginner": "Get the top of your screen at eye level before you buy anything else. A stack of books works.",
+        "some": "Spend on the chair before the monitor. You sit in it every minute you work.",
+        "experienced": "Try chairs in person where you can. Fit matters more than brand."
+      }
+    },
+    {
+      "id": "podcasting",
+      "title": "Content Creation & Podcasting",
+      "short": "Content & Podcasting",
+      "blurb": "Mics, cameras and software for voices people binge.",
+      "icon": "mic",
+      "goal": {
+        "q": "What are you making?",
+        "options": [
+          { "v": "solo", "label": "Solo podcast", "hint": "Just you, maybe voiceover" },
+          { "v": "duo", "label": "Two-person show", "hint": "Co-host or remote guests" },
+          { "v": "video", "label": "Video content", "hint": "YouTube, Reels, TikTok" },
+          { "v": "stream", "label": "Live streaming", "hint": "Twitch, YouTube Live" }
+        ]
+      },
+      "tiers": [
+        { "v": "starter", "label": "Starter", "hint": "Under €250" },
+        { "v": "mid", "label": "Serious", "hint": "€250 to €700" },
+        { "v": "premium", "label": "No compromises", "hint": "€700+" }
+      ],
+      "priority": {
+        "q": "What matters most?",
+        "options": [
+          { "v": "sound", "label": "Best sound", "hint": "Listeners notice audio first" },
+          { "v": "easy", "label": "Simple setup", "hint": "Plug in and press record" },
+          { "v": "value", "label": "Value", "hint": "Test the idea cheaply" },
+          { "v": "portable", "label": "Portable", "hint": "Record anywhere" }
+        ]
+      },
+      "slots": ["mic", "interface", "visual", "essential", "software"],
+      "slotLabels": { "mic": "Microphone", "interface": "Interface / recorder", "visual": "Camera", "essential": "The essential extra", "software": "Software" },
+      "tips": {
+        "beginner": "Record in the room with the most soft furnishings. Curtains and a sofa beat any foam panels.",
+        "some": "Get closer to the mic, about a fist away, and turn the gain down. Less room sound, cleaner voice.",
+        "experienced": "Record a separate backup track. One failed recording costs more than a second SD card."
+      }
+    },
+    {
+      "id": "coffee",
+      "title": "Coffee & Espresso Stations",
+      "short": "Coffee & Espresso",
+      "blurb": "Machines, grinders and tools for café-grade cups at home or on the go.",
+      "icon": "cup",
+      "goal": {
+        "q": "What do you drink, and where?",
+        "options": [
+          { "v": "milk", "label": "Lattes & flat whites", "hint": "Milk drinks most days" },
+          { "v": "espresso", "label": "Straight espresso", "hint": "Short, strong, dialled in" },
+          { "v": "filter", "label": "Filter & pour-over", "hint": "Black coffee, clean taste" },
+          { "v": "easy", "label": "Push-button coffee", "hint": "Good coffee, no fuss" },
+          { "v": "travel", "label": "On the go", "hint": "Camping, van, office, travel" }
+        ]
+      },
+      "tiers": [
+        { "v": "starter", "label": "Starter", "hint": "Under €300" },
+        { "v": "mid", "label": "Serious", "hint": "€300 to €900" },
+        { "v": "premium", "label": "No compromises", "hint": "€900+" }
+      ],
+      "priority": {
+        "q": "What matters most?",
+        "options": [
+          { "v": "taste", "label": "Best taste", "hint": "Café quality in the cup" },
+          { "v": "ease", "label": "Easy mornings", "hint": "Fast and simple" },
+          { "v": "value", "label": "Value", "hint": "Most improvement per euro" },
+          { "v": "space", "label": "Small and compact", "hint": "Counter or bag space is tight" }
+        ]
+      },
+      "slots": ["brewer", "grinder", "tool", "beans"],
+      "slotsByGoal": { "easy": ["brewer", "beans", "water", "cleaning"] },
+      "slotLabels": { "brewer": "The machine", "grinder": "Grinder", "tool": "The essential tool", "beans": "Beans", "water": "Water", "cleaning": "Care" },
+      "tips": {
+        "beginner": "Fresh beans make the biggest difference of all. Look for a roast date within the last month.",
+        "some": "Weigh everything. Coffee in, coffee out and time are the three numbers that fix most bad cups.",
+        "experienced": "Change one thing at a time: grind first, then dose, then temperature."
+      }
+    }
+  ]
+}

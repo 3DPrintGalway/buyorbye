@@ -1,0 +1,28 @@
+{
+  "_help": "Edit these values and redeploy. Leave a value empty to hide that feature. See README.md.",
+
+  "amazonTag": "",
+  "amazonDomain": "www.amazon.co.uk",
+
+  "awinPublisherId": "",
+  "_awinMerchants_help": "Awin advertisers you are APPROVED with. Only these get Awin tracking links; others link straight to the shop. OutIn = 36144, Bambu Lab = 46345.",
+  "awinMerchants": ["36144"],
+
+  "stripeListingLink": "",
+  "stripeTipLink": "",
+
+  "newsletterFormAction": "",
+  "newsletterEmailField": "fields[email]",
+
+  "ga4Id": "",
+  "metaPixelId": "",
+
+  "tiktokUrl": "",
+  "instagramUrl": "",
+  "youtubeUrl": "",
+
+  "contactEmail": "hello@buyorbye.ie",
+  "legalName": "[Your full legal name]",
+  "tradingAddress": "[Your business address]",
+  "lastUpdated": "29 November 2026"
+}
