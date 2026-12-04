@@ -4,3 +4,33 @@
 
 [functions]
   node_bundler = "esbuild"
+
+# Old Shopify links (shared on TikTok, Instagram, Google) forward to the shop's new address.
+[[redirects]]
+  from = "/products/*"
+  to = "https://shop.buyorbye.ie/products/:splat"
+  status = 301
+[[redirects]]
+  from = "/collections/*"
+  to = "https://shop.buyorbye.ie/collections/:splat"
+  status = 301
+[[redirects]]
+  from = "/pages/*"
+  to = "https://shop.buyorbye.ie/pages/:splat"
+  status = 301
+[[redirects]]
+  from = "/policies/*"
+  to = "https://shop.buyorbye.ie/policies/:splat"
+  status = 301
+[[redirects]]
+  from = "/cart"
+  to = "https://shop.buyorbye.ie/cart"
+  status = 301
+[[redirects]]
+  from = "/account"
+  to = "https://shop.buyorbye.ie/account"
+  status = 301
+[[redirects]]
+  from = "/shop"
+  to = "https://shop.buyorbye.ie/"
+  status = 301
