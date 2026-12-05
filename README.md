@@ -25,7 +25,7 @@ lib/catalog.mjs        shared link rules
 
 | Field | What to put |
 |---|---|
-| `amazonTag` | Your amazon.co.uk tracking ID (ends in `-21`). Empty = Amazon links work but earn nothing |
+| `amazonTag` | Your amazon.ie store ID (`buyorbye0e4-21`). Empty = Amazon links work but earn nothing |
 | `awinPublisherId` | Your Awin publisher ID (top-left of the Awin dashboard, a number) |
 | `awinMerchants` | Awin advertisers you're **approved** with. OutIn `36144` is in already. Add Bambu Lab `46345` when they approve you |
 | `stripeListingLink`, `stripeTipLink` | Stripe Payment Links (section 5). Empty = "Email us to apply" and no tip button |

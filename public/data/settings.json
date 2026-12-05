@@ -1,7 +1,7 @@
 {
   "_help": "Edit these values and redeploy. Leave a value empty to hide that feature. See README.md.",
-  "amazonTag": "",
-  "amazonDomain": "www.amazon.co.uk",
+  "amazonTag": "buyorbye0e4-21",
+  "amazonDomain": "www.amazon.ie",
   "awinPublisherId": "3155864",
   "_awinMerchants_help": "Awin advertisers you are APPROVED with. Only these get Awin tracking links; others link straight to the shop. OutIn = 36144, Bambu Lab = 46345.",
   "awinMerchants": [
