@@ -60,7 +60,7 @@
   };
 
   // ---------- data loading ----------
-  async function getJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url); return r.json(); }
+  async function getJSON(url) { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(url); return r.json(); }
   BOB.settings = getJSON('/data/settings.json').catch(() => ({}));
   BOB.quiz = () => getJSON('/data/quiz.json');
 
@@ -72,7 +72,7 @@
       const t = r.ok ? await r.text() : '';
       if (t.trim().toLowerCase().startsWith('id,')) return { rows: BOB.parseCSV(t), redirects: true };
     } catch { /* functions not available */ }
-    const r = await fetch('/data/catalog.csv');
+    const r = await fetch('/data/catalog.csv', { cache: 'no-cache' });
     return { rows: BOB.parseCSV(await r.text()), redirects: false };
   })().then((c) => {
     c.rows = c.rows.filter((x) => x.id && String(x.active).toUpperCase() !== 'FALSE');
@@ -163,6 +163,7 @@
           <a href="/#categories">Stack Finder</a><a href="/promote">Promote your product</a>
           <a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
           <button type="button" class="linklike" data-cookie-settings>Cookie settings</button>
+          ${s.stripeTipLink ? `<a href="${BOB.esc(s.stripeTipLink)}" target="_blank" rel="noopener">☕ Buy me a coffee</a>` : ''}
         </nav>
       </div>
       <p class="small muted disclosure-foot">Some links on this site are affiliate links. If you buy through them we may earn a small commission, at no extra cost to you. It never changes which products we recommend. As an Amazon Associate we earn from qualifying purchases. Prices are typical ranges in euro and change often, so always check the retailer. Partner listings are paid and always labelled.</p>

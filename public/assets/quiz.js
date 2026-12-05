@@ -147,6 +147,7 @@
         </div>
         <div class="items">${cards}</div>
         <aside class="tip"><strong>Tip:</strong> ${esc(cat.tips[answers.experience] || '')}</aside>
+        ${s.stripeTipLink ? `<aside class="tipjar no-print"><p><strong>Saved you from a bad buy?</strong> BuyOrBye is independent and ad-free. A coffee keeps it that way.</p><a class="btn" href="${esc(s.stripeTipLink)}" target="_blank" rel="noopener" data-tip>☕ Buy me a coffee</a></aside>` : ''}
         ${partnerCards}
         ${newsletter}
         <div class="restart no-print">
@@ -158,6 +159,7 @@
 
     app.querySelectorAll('[data-go]').forEach((a) => a.addEventListener('click', () =>
       BOB.track('affiliate_click', { item_id: a.dataset.go, category: cat.id })));
+    app.querySelectorAll('[data-tip]').forEach((a) => a.addEventListener('click', () => BOB.track('tip_click', { category: cat.id })));
     app.querySelectorAll('[data-video]').forEach((a) => a.addEventListener('click', () =>
       BOB.track('video_click', { item_id: a.dataset.video, category: cat.id })));
 

@@ -154,6 +154,8 @@ p { margin: 0 0 1em; }
 .item-foot { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; margin-top: 18px; }
 .no-link { font-weight: 600; color: var(--muted); }
 .tip { margin: 24px 0; padding: 18px 20px; border-left: 4px solid var(--mark); background: var(--surface); border-radius: 0 var(--radius) var(--radius) 0; }
+.tipjar { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 24px 0; padding: 18px 20px; border: 2px dashed var(--line); border-radius: var(--radius); }
+.tipjar p { margin: 0; max-width: 52ch; }
 .partners { margin: 32px 0; }
 .partner { position: relative; border-style: dashed; }
 .badge { display: inline-block; font: 700 .72rem/1 var(--body); letter-spacing: .08em; text-transform: uppercase; padding: 5px 8px; border-radius: 6px; background: var(--mark); color: #17150f; margin-bottom: 8px; }

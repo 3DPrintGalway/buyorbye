@@ -5,4 +5,4 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
 /data/*
-  Cache-Control: public, max-age=300
+  Cache-Control: public, max-age=0, must-revalidate
