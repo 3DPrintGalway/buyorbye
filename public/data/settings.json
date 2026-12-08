@@ -3,9 +3,10 @@
   "amazonTag": "buyorbye0e4-21",
   "amazonDomain": "www.amazon.ie",
   "awinPublisherId": "3155864",
-  "_awinMerchants_help": "Awin advertisers you are APPROVED with. Only these get Awin tracking links; others link straight to the shop. OutIn = 36144, Bambu Lab = 46345.",
+  "_awinMerchants_help": "Awin advertisers you are APPROVED with. Only these get Awin tracking links; others link straight to the shop. OutIn = 36144, Decathlon Ireland = 37550, Bambu Lab = 46345 (pending).",
   "awinMerchants": [
-    "36144"
+    "36144",
+    "37550"
   ],
   "stripeListingLink": "https://buy.stripe.com/cNi00je5ndghepX9Ok2B200",
   "stripeTipLink": "https://buy.stripe.com/5kQcN50ex5NP2Hfd0w2B201",
