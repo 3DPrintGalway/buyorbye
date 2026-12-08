@@ -498,6 +498,114 @@
         "some": "Little and often wins. A robot trims a few millimetres every day, so the grass thickens and moss and weeds struggle.",
         "experienced": "No robot cuts the last few centimetres along walls and beds. Plan a quick strimmer pass every few weeks."
       }
+    },
+    {
+      "id": "camping",
+      "title": "Camping & Hiking",
+      "short": "Camping & Hiking",
+      "blurb": "Tents, sleeping bags and hill kit for Irish weather, from festival weekends to wild camps.",
+      "icon": "tent",
+      "goal": {
+        "q": "What kind of trip?",
+        "options": [
+          {
+            "v": "hike",
+            "label": "Day hikes",
+            "hint": "Hills and trails, home by dark"
+          },
+          {
+            "v": "wild",
+            "label": "Wild camping & treks",
+            "hint": "Carry everything on your back"
+          },
+          {
+            "v": "family",
+            "label": "Family campsite",
+            "hint": "Drive up, pitch, relax"
+          },
+          {
+            "v": "festival",
+            "label": "Festivals & weekends",
+            "hint": "One or two nights, quick and cheap"
+          }
+        ]
+      },
+      "tiers": [
+        {
+          "v": "starter",
+          "label": "Starter",
+          "hint": "Keep it cheap"
+        },
+        {
+          "v": "mid",
+          "label": "Serious",
+          "hint": "Better kit that lasts"
+        },
+        {
+          "v": "premium",
+          "label": "No compromises",
+          "hint": "Best of the range"
+        }
+      ],
+      "priority": {
+        "q": "What matters most?",
+        "options": [
+          {
+            "v": "dry",
+            "label": "Staying dry",
+            "hint": "Built for Irish rain"
+          },
+          {
+            "v": "light",
+            "label": "Light to carry",
+            "hint": "Every gram counts"
+          },
+          {
+            "v": "easy",
+            "label": "Quick and easy",
+            "hint": "Less faff, more fun"
+          },
+          {
+            "v": "value",
+            "label": "Value",
+            "hint": "Most kit per euro"
+          }
+        ]
+      },
+      "slots": [
+        "shelter",
+        "sleep",
+        "mat",
+        "light"
+      ],
+      "slotsByGoal": {
+        "hike": [
+          "jacket",
+          "pack",
+          "light"
+        ],
+        "wild": [
+          "shelter",
+          "sleep",
+          "mat",
+          "pack",
+          "stove"
+        ]
+      },
+      "slotLabels": {
+        "shelter": "The tent",
+        "sleep": "Sleeping bag",
+        "mat": "Sleeping mat",
+        "light": "Light",
+        "pack": "Backpack",
+        "jacket": "Rain jacket",
+        "stove": "Cooking"
+      },
+      "tips": {
+        "beginner": "Pitch your tent once in the garden before the trip. Finding a missing peg at home beats finding it in the rain.",
+        "some": "The mat matters as much as the bag. The cold ground steals more heat than the air, so check the mat's R-value (3+ for Irish nights).",
+        "experienced": "Pack in dry bags inside the rucksack. Covers leak; a wet sleeping bag ruins the trip."
+      }
     }
   ]
 }

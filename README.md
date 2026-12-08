@@ -7,7 +7,7 @@ A static site plus two small Netlify Functions, hosted on your existing Netlify 
 ```
 public/                the website
   index.html           home
-  quiz.html            quiz + results (/quiz?c=3d-printing|home-office|podcasting|coffee|garden)
+  quiz.html            quiz + results (/quiz?c=3d-printing|home-office|podcasting|coffee|garden|camping)
   promote.html         €29/month partner listings
   privacy.html  terms.html  contact.html  404.html
   data/catalog.csv     products (the site's own copy; a Google Sheet can override it)
@@ -51,7 +51,7 @@ After that, sheet edits go live within about 5 minutes. If the sheet ever breaks
 | Column | Meaning |
 |---|---|
 | `id` | Unique, lowercase, no spaces. Becomes `/go/<id>`. **Never change an id once live** |
-| `category` | `3d-printing`, `home-office`, `podcasting`, `coffee`, `garden` |
+| `category` | `3d-printing`, `home-office`, `podcasting`, `coffee`, `garden`, `camping` |
 | `slot` | Which position it fills (see `slots` in quiz.json, e.g. `printer`, `brewer`, `software`) |
 | `tiers` | `starter`, `mid`, `premium`, separated by `\|` |
 | `goals` | Goal answers it suits, e.g. `beginner\|cosplay`, or `any` |
