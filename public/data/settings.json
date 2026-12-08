@@ -3,10 +3,11 @@
   "amazonTag": "buyorbye0e4-21",
   "amazonDomain": "www.amazon.ie",
   "awinPublisherId": "3155864",
-  "_awinMerchants_help": "Awin advertisers you are APPROVED with. Only these get Awin tracking links; others link straight to the shop. OutIn = 36144, Decathlon Ireland = 37550, Bambu Lab = 46345 (pending).",
+  "_awinMerchants_help": "Awin advertisers you are APPROVED with. Only these get Awin tracking links; others link straight to the shop. OutIn = 36144, Decathlon Ireland = 37550, Anthbot Denmark = 127127, Bambu Lab = 46345 (pending).",
   "awinMerchants": [
     "36144",
-    "37550"
+    "37550",
+    "127127"
   ],
   "stripeListingLink": "https://buy.stripe.com/cNi00je5ndghepX9Ok2B200",
   "stripeTipLink": "https://buy.stripe.com/5kQcN50ex5NP2Hfd0w2B201",
@@ -20,5 +21,5 @@
   "contactEmail": "hello@buyorbye.ie",
   "legalName": "Reinis Krumins",
   "tradingAddress": "Co. Galway",
-  "lastUpdated": "4 December 2026"
+  "lastUpdated": "8 December 2026"
 }

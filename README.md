@@ -7,7 +7,7 @@ A static site plus two small Netlify Functions, hosted on your existing Netlify 
 ```
 public/                the website
   index.html           home
-  quiz.html            quiz + results (/quiz?c=3d-printing|home-office|podcasting|coffee)
+  quiz.html            quiz + results (/quiz?c=3d-printing|home-office|podcasting|coffee|garden)
   promote.html         €29/month partner listings
   privacy.html  terms.html  contact.html  404.html
   data/catalog.csv     products (the site's own copy; a Google Sheet can override it)
@@ -27,7 +27,7 @@ lib/catalog.mjs        shared link rules
 |---|---|
 | `amazonTag` | Your amazon.ie store ID (`buyorbye0e4-21`). Empty = Amazon links work but earn nothing |
 | `awinPublisherId` | Your Awin publisher ID (top-left of the Awin dashboard, a number) |
-| `awinMerchants` | Awin advertisers you're **approved** with. OutIn `36144` is in already. Add Bambu Lab `46345` when they approve you |
+| `awinMerchants` | Awin advertisers you're **approved** with: OutIn `36144`, Decathlon Ireland `37550`, Anthbot Denmark `127127`. Add Bambu Lab `46345` when they approve you |
 | `stripeListingLink`, `stripeTipLink` | Stripe Payment Links (section 5). Empty = "Email us to apply" and no tip button |
 | `tiktokUrl`, `instagramUrl`, `youtubeUrl` | Your BuyOrBye profiles, shown in the footer |
 | `contactEmail`, `legalName`, `tradingAddress` | Required by EU e-commerce rules. A business or virtual address is fine instead of your home |
@@ -51,7 +51,7 @@ After that, sheet edits go live within about 5 minutes. If the sheet ever breaks
 | Column | Meaning |
 |---|---|
 | `id` | Unique, lowercase, no spaces. Becomes `/go/<id>`. **Never change an id once live** |
-| `category` | `3d-printing`, `home-office`, `podcasting`, `coffee` |
+| `category` | `3d-printing`, `home-office`, `podcasting`, `coffee`, `garden` |
 | `slot` | Which position it fills (see `slots` in quiz.json, e.g. `printer`, `brewer`, `software`) |
 | `tiers` | `starter`, `mid`, `premium`, separated by `\|` |
 | `goals` | Goal answers it suits, e.g. `beginner\|cosplay`, or `any` |
