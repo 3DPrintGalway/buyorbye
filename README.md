@@ -6,18 +6,24 @@ A static site plus two small Netlify Functions, hosted on your existing Netlify 
 
 ```
 public/                the website
-  index.html           home
+  index.html           home (example result, categories, popular setups, methodology summary)
+  methodology.html     how products are picked and how the site makes money
+  about.html           who runs BuyOrBye
   quiz.html            quiz + results (/quiz?c=3d-printing|home-office|podcasting|coffee|garden|camping)
   promote.html         €29/month partner listings
   privacy.html  terms.html  contact.html  404.html
   data/catalog.csv     products (the site's own copy; a Google Sheet can override it)
-  data/quiz.json       questions, budget tiers, slot labels, tips
+  data/quiz.json       questions, budget levels, slots, optional slots, popular setups, tips
   data/settings.json   Amazon tag, Awin ID, Stripe links, socials, your details
 netlify/functions/
   go.mts               /go/<id>  → finds the product → redirects to the shop (with your affiliate tracking)
   catalog.mts          /api/catalog → serves the live catalog
 lib/catalog.mjs        shared link rules
+tools/build-pages.mjs  writes the shared <head> tags, header and footer into every page (runs on each deploy)
+tools/test-engine.mjs  tests every quiz answer combination and every link: `node tools/test-engine.mjs`
 ```
+
+Project docs: `AUDIT.md`, `IMPLEMENTATION_PLAN.md`, `DESIGN_SYSTEM.md`, `CHANGELOG.md`, `SEO_CHECKLIST.md`, `MARKETING_PLAYBOOK.md`, `LAUNCH_CHECKLIST.md`.
 
 ---
 
@@ -65,6 +71,7 @@ After that, sheet edits go live within about 5 minutes. If the sheet ever breaks
 | `retailer` | Shown on the button: "Check price at Amazon" |
 | `video` | Optional link to your TikTok/Reel/Short about it. Adds a "▶ Watch our take" button |
 | `featured` | `TRUE` = paid partner card (not used inside stacks) |
+| `evidence` | Optional. `tested` = shows "Hands-on tested". Anything else or empty = "Research-based". Only set `tested` for products you've actually used |
 | `active` | `FALSE` hides the row everywhere |
 
 ### Link formats (one per programme)
@@ -91,7 +98,17 @@ The site is the Netlify project **buyorbye**. To redeploy after changes, ask Cla
 npx netlify deploy --prod
 ```
 
-No build step is needed.
+Netlify runs `node tools/build-pages.mjs` on every deploy (no dependencies), which stamps the header and footer into each page. After editing `settings.json` (socials, tip link, address) the next deploy updates the footer automatically. Before pushing changes to the catalog or quiz, run `node tools/test-engine.mjs`: it must end with `total problems: 0`.
+
+### quiz.json extras
+
+| Field | Meaning |
+|---|---|
+| `primary` | `true` = shown as a big card on the homepage; others appear as "Also covered" chips |
+| `optional` | Slots shown as "Worth it if" instead of "Buy" (e.g. a 3D printer enclosure) |
+| `setups` | Popular setups on the homepage: a title, a blurb and a full set of quiz answers. Prices are computed live |
+
+Items priced `0`–`0` with no link, or named "Skip …", are shown as **Bye**.
 
 ---
 
