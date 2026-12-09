@@ -56,17 +56,17 @@
         {
           "v": "starter",
           "label": "Starter",
-          "hint": "Under €400"
+          "hint": "Spend the least that does the job"
         },
         {
           "v": "mid",
           "label": "Serious",
-          "hint": "€400 to €900"
+          "hint": "Pay more where it makes a difference"
         },
         {
           "v": "premium",
           "label": "No compromises",
-          "hint": "€900+"
+          "hint": "Best of the range, fewer compromises"
         }
       ],
       "priority": {
@@ -110,7 +110,11 @@
         "beginner": "Start with PLA and the default settings. Most first-week failures come from a dirty build plate, so wash it with dish soap.",
         "some": "Learn to tune one setting at a time. Changing five at once tells you nothing.",
         "experienced": "Track your cost per print (filament, power, failures). It tells you which upgrades actually pay back."
-      }
+      },
+      "primary": true,
+      "optional": [
+        "environment"
+      ]
     },
     {
       "id": "home-office",
@@ -147,17 +151,17 @@
         {
           "v": "starter",
           "label": "Starter",
-          "hint": "Under €400"
+          "hint": "Spend the least that does the job"
         },
         {
           "v": "mid",
           "label": "Serious",
-          "hint": "€400 to €1,000"
+          "hint": "Pay more where it makes a difference"
         },
         {
           "v": "premium",
           "label": "No compromises",
-          "hint": "€1,000+"
+          "hint": "Best of the range, fewer compromises"
         }
       ],
       "priority": {
@@ -201,7 +205,11 @@
         "beginner": "Get the top of your screen at eye level before you buy anything else. A stack of books works.",
         "some": "Spend on the chair before the monitor. You sit in it every minute you work.",
         "experienced": "Try chairs in person where you can. Fit matters more than brand."
-      }
+      },
+      "primary": true,
+      "optional": [
+        "upgrade"
+      ]
     },
     {
       "id": "podcasting",
@@ -238,17 +246,17 @@
         {
           "v": "starter",
           "label": "Starter",
-          "hint": "Under €250"
+          "hint": "Spend the least that does the job"
         },
         {
           "v": "mid",
           "label": "Serious",
-          "hint": "€250 to €700"
+          "hint": "Pay more where it makes a difference"
         },
         {
           "v": "premium",
           "label": "No compromises",
-          "hint": "€700+"
+          "hint": "Best of the range, fewer compromises"
         }
       ],
       "priority": {
@@ -294,7 +302,12 @@
         "beginner": "Record in the room with the most soft furnishings. Curtains and a sofa beat any foam panels.",
         "some": "Get closer to the mic, about a fist away, and turn the gain down. Less room sound, cleaner voice.",
         "experienced": "Record a separate backup track. One failed recording costs more than a second SD card."
-      }
+      },
+      "primary": true,
+      "optional": [
+        "visual",
+        "software"
+      ]
     },
     {
       "id": "coffee",
@@ -336,17 +349,17 @@
         {
           "v": "starter",
           "label": "Starter",
-          "hint": "Under €300"
+          "hint": "Spend the least that does the job"
         },
         {
           "v": "mid",
           "label": "Serious",
-          "hint": "€300 to €900"
+          "hint": "Pay more where it makes a difference"
         },
         {
           "v": "premium",
           "label": "No compromises",
-          "hint": "€900+"
+          "hint": "Best of the range, fewer compromises"
         }
       ],
       "priority": {
@@ -408,7 +421,12 @@
         "beginner": "Fresh beans make the biggest difference of all. Look for a roast date within the last month.",
         "some": "Weigh everything. Coffee in, coffee out and time are the three numbers that fix most bad cups.",
         "experienced": "Change one thing at a time: grind first, then dose, then temperature."
-      }
+      },
+      "primary": false,
+      "optional": [
+        "tool",
+        "cleaning"
+      ]
     },
     {
       "id": "garden",
@@ -445,17 +463,17 @@
         {
           "v": "starter",
           "label": "Starter",
-          "hint": "Under €700"
+          "hint": "Spend the least that does the job"
         },
         {
           "v": "mid",
           "label": "Serious",
-          "hint": "€700 to €1,300"
+          "hint": "Pay more where it makes a difference"
         },
         {
           "v": "premium",
           "label": "No compromises",
-          "hint": "€1,300+"
+          "hint": "Best of the range, fewer compromises"
         }
       ],
       "priority": {
@@ -497,7 +515,12 @@
         "beginner": "Measure your lawn before you buy: Google Maps has a free measure tool. Buy for your area plus about 20%.",
         "some": "Little and often wins. A robot trims a few millimetres every day, so the grass thickens and moss and weeds struggle.",
         "experienced": "No robot cuts the last few centimetres along walls and beds. Plan a quick strimmer pass every few weeks."
-      }
+      },
+      "primary": false,
+      "optional": [
+        "shelter",
+        "spares"
+      ]
     },
     {
       "id": "camping",
@@ -534,17 +557,17 @@
         {
           "v": "starter",
           "label": "Starter",
-          "hint": "Keep it cheap"
+          "hint": "Spend the least that does the job"
         },
         {
           "v": "mid",
           "label": "Serious",
-          "hint": "Better kit that lasts"
+          "hint": "Pay more where it makes a difference"
         },
         {
           "v": "premium",
           "label": "No compromises",
-          "hint": "Best of the range"
+          "hint": "Best of the range, fewer compromises"
         }
       ],
       "priority": {
@@ -605,6 +628,57 @@
         "beginner": "Pitch your tent once in the garden before the trip. Finding a missing peg at home beats finding it in the rain.",
         "some": "The mat matters as much as the bag. The cold ground steals more heat than the air, so check the mat's R-value (3+ for Irish nights).",
         "experienced": "Pack in dry bags inside the rucksack. Covers leak; a wet sleeping bag ruins the trip."
+      },
+      "primary": false,
+      "optional": [
+        "stove"
+      ]
+    }
+  ],
+  "budgetQuestion": "How much do you want to spend?",
+  "setups": [
+    {
+      "title": "Beginner 3D printing setup",
+      "blurb": "A printer that works out of the box, the filament to start with and the cheap extras that save first-week headaches.",
+      "answers": {
+        "c": "3d-printing",
+        "goal": "beginner",
+        "experience": "beginner",
+        "tier": "starter",
+        "priority": "easy"
+      }
+    },
+    {
+      "title": "Laptop desk for a small space",
+      "blurb": "Raise the laptop, fix the chair, add a proper keyboard. No monitor needed yet.",
+      "answers": {
+        "c": "home-office",
+        "goal": "laptop",
+        "experience": "beginner",
+        "tier": "starter",
+        "priority": "value"
+      }
+    },
+    {
+      "title": "Smartphone video creator kit",
+      "blurb": "Use the camera you already own. Spend on sound and light, skip the audio interface.",
+      "answers": {
+        "c": "podcasting",
+        "goal": "video",
+        "experience": "beginner",
+        "tier": "starter",
+        "priority": "value"
+      }
+    },
+    {
+      "title": "Functional parts workshop",
+      "blurb": "A fast enclosed printer for PETG and ASA, plus the measuring and drying kit that makes parts fit.",
+      "answers": {
+        "c": "3d-printing",
+        "goal": "functional",
+        "experience": "experienced",
+        "tier": "mid",
+        "priority": "strength"
       }
     }
   ]

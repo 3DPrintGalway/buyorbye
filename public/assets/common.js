@@ -87,10 +87,28 @@
     return BOB.resolveLink(item.link, s, item.id);
   };
 
+  // ---------- campaign attribution (session only, nothing personal) ----------
+  const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+  try {
+    const qs = new URLSearchParams(location.search);
+    const found = Object.fromEntries(UTM_KEYS.filter((k) => qs.get(k)).map((k) => [k, qs.get(k).slice(0, 80)]));
+    if (Object.keys(found).length) sessionStorage.setItem('bob-utm', JSON.stringify(found));
+  } catch { /* storage blocked */ }
+  BOB.utm = () => { try { return JSON.parse(sessionStorage.getItem('bob-utm') || '{}'); } catch { return {}; } };
+
+  // Which affiliate network a catalog link uses (for analytics, never shown as a purchase).
+  BOB.network = (link) => {
+    const l = String(link || '');
+    if (l.startsWith('amzn:') || l.startsWith('asin:')) return 'amazon';
+    if (l.startsWith('awin:')) return 'awin';
+    return l ? 'direct' : 'none';
+  };
+
   // ---------- analytics (only after consent) ----------
   BOB.track = function (name, params) {
     try {
-      if (window.gtag) window.gtag('event', name, params || {});
+      const p = Object.assign({ country: 'IE' }, BOB.utm(), params || {});
+      if (window.gtag) window.gtag('event', name, p);
       if (window.fbq && name === 'quiz_complete') window.fbq('track', 'Lead');
     } catch { /* ignore */ }
   };
@@ -132,60 +150,24 @@
     document.body.appendChild(el);
   }
 
-  // ---------- layout ----------
-  const page = document.body.dataset.page || '';
-  function header(s) {
-    const tip = s.stripeTipLink ? `<a class="nav-tip" href="${BOB.esc(s.stripeTipLink)}" target="_blank" rel="noopener">Buy me a coffee</a>` : '';
-    return `<a class="skip" href="#main">Skip to content</a>
-    <header class="site-header"><div class="wrap header-row">
-      <a class="logo" href="/" aria-label="BuyOrBye home">Buy<span class="logo-or">or</span><span class="logo-bye">Bye</span></a>
-      <nav class="nav" aria-label="Main">
-        <a href="/#categories" ${page === 'home' ? 'aria-current="page"' : ''}>Stack Finder</a>
-        <a href="/promote" ${page === 'promote' ? 'aria-current="page"' : ''}>Promote</a>
-        ${tip}
-        <button class="theme-toggle" type="button" aria-label="Switch light or dark mode">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
-        </button>
-      </nav>
-    </div></header>`;
-  }
-  function footer(s) {
-    const socials = [['tiktokUrl', 'TikTok'], ['instagramUrl', 'Instagram'], ['youtubeUrl', 'YouTube']]
-      .filter(([k]) => s[k]).map(([k, n]) => `<a href="${BOB.esc(s[k])}" target="_blank" rel="noopener me">${n}</a>`).join('');
-    return `<footer class="site-footer"><div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <a class="logo" href="/">Buy<span class="logo-or">or</span><span class="logo-bye">Bye</span></a>
-          <p class="muted small">Buy the right gear. Bye the waste.</p>
-          ${socials ? `<p class="footer-social small">${socials}</p>` : ''}
-        </div>
-        <nav class="footer-links" aria-label="Footer">
-          <a href="/#categories">Stack Finder</a><a href="/promote">Promote your product</a>
-          <a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
-          <button type="button" class="linklike" data-cookie-settings>Cookie settings</button>
-          ${s.stripeTipLink ? `<a href="${BOB.esc(s.stripeTipLink)}" target="_blank" rel="noopener">☕ Buy me a coffee</a>` : ''}
-        </nav>
-      </div>
-      <p class="small muted disclosure-foot">Some links on this site are affiliate links. If you buy through them we may earn a small commission, at no extra cost to you. It never changes which products we recommend. As an Amazon Associate we earn from qualifying purchases. Prices are typical ranges in euro and change often, so always check the retailer. Partner listings are paid and always labelled.</p>
-      <p class="small muted">© ${new Date().getFullYear()} BuyOrBye</p>
-    </div></footer>`;
-  }
-
-  BOB.settings.then((s) => {
-    document.body.insertAdjacentHTML('afterbegin', header(s));
-    document.body.insertAdjacentHTML('beforeend', footer(s));
-    document.querySelectorAll('[data-setting]').forEach((el) => {
-      const v = s[el.dataset.setting]; if (v) el.textContent = v;
-    });
-    document.querySelectorAll('[data-setting-mail]').forEach((el) => {
-      if (s.contactEmail) { el.textContent = s.contactEmail; el.href = 'mailto:' + s.contactEmail; }
-    });
-    document.querySelector('.theme-toggle').addEventListener('click', () => {
+  // ---------- layout (header and footer are static HTML, see tools/build-pages.mjs) ----------
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('.theme-toggle')) {
       const cur = document.documentElement.getAttribute('data-theme') ||
         (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       const next = cur === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
       store.set('bob-theme', next);
+    }
+    if (e.target.closest('[data-tip]')) BOB.track('tip_click', { page: document.body.dataset.page || '' });
+  });
+
+  BOB.settings.then((s) => {
+    document.querySelectorAll('[data-setting]').forEach((el) => {
+      const v = s[el.dataset.setting]; if (v) el.textContent = v;
+    });
+    document.querySelectorAll('[data-setting-mail]').forEach((el) => {
+      if (s.contactEmail) { el.textContent = s.contactEmail; el.href = 'mailto:' + s.contactEmail; }
     });
     document.addEventListener('click', (e) => {
       if (e.target.closest('[data-cookie-settings]')) {

@@ -3,44 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BuyOrBye · Find the right gear in 60 seconds</title>
-  <meta name="description" content="Answer 4 quick questions and get a costed gear stack with honest Buy and Bye verdicts for 3D printing, home office, podcasting, coffee, robot mowers and camping. Made in Ireland, prices in euro.">
+  <title>BuyOrBye · Buy the right gear. Bye the waste.</title>
+  <meta name="description" content="Personalised gear setups for 3D printing, desk setups and content creation, plus coffee, camping and robot mowers. What to buy, what to skip and what it costs in euro.">
   <link rel="canonical" href="https://buyorbye.ie/">
   <meta property="og:site_name" content="BuyOrBye">
   <meta property="og:title" content="BuyOrBye · Buy the right gear. Bye the waste.">
-  <meta property="og:description" content="Answer 4 quick questions and get a costed gear stack with honest Buy and Bye verdicts for 3D printing, home office, podcasting, coffee, robot mowers and camping. Made in Ireland, prices in euro.">
+  <meta property="og:description" content="Personalised gear setups for 3D printing, desk setups and content creation, plus coffee, camping and robot mowers. What to buy, what to skip and what it costs in euro.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://buyorbye.ie/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://buyorbye.ie/#org","name":"BuyOrBye","url":"https://buyorbye.ie/","logo":"https://buyorbye.ie/assets/favicon.svg","email":"hello@buyorbye.ie","areaServed":"IE"},{"@type":"WebSite","@id":"https://buyorbye.ie/#website","url":"https://buyorbye.ie/","name":"BuyOrBye","inLanguage":"en-IE","publisher":{"@id":"https://buyorbye.ie/#org"}}]}</script>
+  <!-- @head -->
   <meta name="theme-color" content="#17150f">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/style.css">
+  <script>try{var t=localStorage.getItem('bob-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <!-- /@head -->
   
 </head>
 <body data-page="home">
+<!-- @header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-row">
+  <a class="logo" href="/" aria-label="BuyOrBye home">Buy<span class="logo-or">or</span><span class="logo-bye">Bye</span></a>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-link" href="/#setups">Popular setups</a>
+    <a class="nav-link" href="/methodology">How we pick</a>
+    <a class="nav-link nav-hide-sm" href="/about">About</a>
+    <a class="btn btn-sm" href="/#start">Build my setup</a>
+    <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </nav>
+</div></header>
+<!-- /@header -->
 <main id="main">
     <section class="hero wrap">
-      <p class="eyebrow">Gear stack finder · Prices in euro · Made in Galway</p>
-      <h1><span class="buy">Buy</span> the right gear. <span class="bye">Bye</span> the waste.</h1>
-      <p class="lede">Answer 4 quick questions and get a costed setup with an honest verdict on every item, including when the right move is to <span class="mark">buy nothing at all</span>.</p>
-      <a class="btn" href="#categories">Pick your stack →</a>
-      <ul class="hero-meta">
-        <li>4 questions</li><li>Under 60 seconds</li><li>Pros and cons for every item</li><li>No sign-up</li>
-      </ul>
+      <div>
+        <p class="eyebrow">Gear recommendations for Ireland · Prices in euro</p>
+        <h1><span class="buy">Buy</span> the right gear. <span class="bye">Bye</span> the waste.</h1>
+        <p class="lede">Get a personalised equipment setup based on your budget, experience and goals. See what's worth buying, what you can skip, and where your money does the most.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#start">Build my setup</a>
+          <a class="btn btn-ghost" href="#setups">See popular setups</a>
+        </div>
+        <ul class="hero-meta">
+          <li>4 questions</li><li>Pros and cons for every item</li><li>"Skip it" when you don't need it</li><li>No sign-up</li>
+        </ul>
+      </div>
+      <aside class="demo" id="demo" aria-label="Example result">
+        <p class="demo-label">Example result</p>
+      </aside>
     </section>
 
-    <section class="section" id="categories">
+    <section class="section" id="start"><span id="categories"></span>
       <div class="wrap">
         <div class="section-head">
-          <h2>Choose your world</h2>
-          <p class="muted">Each quiz builds a costed stack tuned to your budget.</p>
+          <h2>Build my setup</h2>
+          <p class="muted">Pick what you're kitting out. Four questions later you get a costed setup with a verdict on every item.</p>
         </div>
         <div class="cat-grid" id="cat-grid"></div>
+        <div class="cat-more" id="cat-more"></div>
+      </div>
+    </section>
+
+    <section class="section" id="setups">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Popular setups</h2>
+          <p class="muted">Ready-made results from the same recommendations as the quiz. Prices are typical euro prices, not live offers.</p>
+        </div>
+        <div class="setup-grid" id="setup-grid"></div>
       </div>
     </section>
 
@@ -48,48 +86,73 @@
       <div class="wrap">
         <div class="section-head"><h2>How it works</h2></div>
         <ol class="steps">
-          <li><h3>Pick a category</h3><p class="muted">3D printing, desk setup, content creation, coffee, your lawn or a camping trip.</p></li>
-          <li><h3>Answer 4 questions</h3><p class="muted">Your goal, experience, budget and the one thing you care about most.</p></li>
-          <li><h3>Buy or Bye</h3><p class="muted">A costed stack with real pros, real limitations and a price-check link.</p></li>
+          <li><h3>Tell us your goals and budget</h3><p class="muted">What you're doing, how experienced you are, how much you want to spend and what matters most.</p></li>
+          <li><h3>Get a personalised setup</h3><p class="muted">One pick per job, costed in euro, with the honest downsides of every product.</p></li>
+          <li><h3>Buy what matters. Skip what doesn't.</h3><p class="muted">Essentials first, nice-to-haves marked as optional, and things you don't need marked "Bye".</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap">
-        <div class="section-head"><h2>Our promise</h2></div>
-        <div class="split">
-          <div class="promise buy">
-            <h3>What you get</h3>
-            <ul>
-              <li>The downsides of every product, not just the upsides</li>
-              <li>"Skip it" picks when you don't need to spend yet</li>
-              <li>Non-commission picks when they're the better buy</li>
-            </ul>
-          </div>
-          <div class="promise bye">
-            <h3>What you won't get</h3>
-            <ul>
-              <li>Paid placement inside your stack: partners only appear in a labelled box</li>
-              <li>Fake urgency or countdown timers</li>
-              <li>Your email sold to anyone</li>
-            </ul>
-          </div>
+    <section class="section" id="trust">
+      <div class="wrap trust">
+        <div>
+          <div class="section-head"><h2>How we pick, and how we get paid</h2></div>
+          <ul class="trust-list">
+            <li><h3>Research first</h3><p>Picks are based on specifications, manufacturer information, long-term owner reviews and price checks. Nothing on the site is labelled "tested" unless it has actually been used by us.</p></li>
+            <li><h3>The downsides are always shown</h3><p>Every product gets a "Why bye" list. If the right answer is to spend nothing, the setup says so.</p></li>
+            <li><h3>Commission doesn't choose the product</h3><p>Some links earn us a small commission at no cost to you. Some recommendations earn nothing at all, like buying beans from a local roaster.</p></li>
+            <li><h3>Paid listings are labelled</h3><p>Partners can pay for a clearly marked "Sponsored" card. They can't buy a place inside your setup.</p></li>
+          </ul>
+          <p style="margin-top:24px"><a class="text-link" href="/methodology">Read the full methodology →</a></p>
         </div>
+        <aside class="legend" aria-label="What the labels mean">
+          <dl>
+            <div><dt><span class="vbadge buy">Buy</span></dt><dd>Essential for this setup and good value for the job.</dd></div>
+            <div><dt><span class="vbadge cond">Worth it if</span></dt><dd>Optional. Worth adding only in the situation described.</dd></div>
+            <div><dt><span class="vbadge bye">Bye</span></dt><dd>Skip it. You don't need to spend money here yet.</dd></div>
+            <div><dt><span class="etag">Research-based</span></dt><dd>Chosen from research, not hands-on testing. Tested products are labelled "Hands-on tested".</dd></div>
+          </dl>
+        </aside>
       </div>
+    </section>
+
+    <section class="section" id="brief-wrap" hidden>
+      <div class="wrap" id="brief"></div>
     </section>
 
     <section class="section" id="partners">
       <div class="wrap">
         <div class="section-head">
           <h2>Partner picks</h2>
-          <p class="muted">Paid listings from vetted brands. Always labelled.</p>
+          <p class="muted">Paid listings from brands we'd recommend anyway. Always labelled "Sponsored".</p>
         </div>
         <div class="partner-grid" id="partner-grid"></div>
       </div>
     </section>
   </main>
+<!-- @footer -->
+<footer class="site-footer"><div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="/">Buy<span class="logo-or">or</span><span class="logo-bye">Bye</span></a>
+      <p class="muted small">Buy the right gear. Bye the waste.<br>Spend smarter, not more.</p>
+      
+    </div>
+    <nav class="footer-col" aria-label="Categories"><h2 class="footer-h">Categories</h2><a href="/quiz?c=3d-printing">3D Printing</a><a href="/quiz?c=home-office">Home Office</a><a href="/quiz?c=podcasting">Content &amp; Podcasting</a><a href="/quiz?c=coffee">Coffee &amp; Espresso</a><a href="/quiz?c=garden">Garden &amp; Lawn</a><a href="/quiz?c=camping">Camping &amp; Hiking</a></nav>
+    <nav class="footer-col" aria-label="BuyOrBye"><h2 class="footer-h">BuyOrBye</h2>
+      <a href="/about">About</a><a href="/methodology">How we pick products</a><a href="/promote">Promote your product</a><a href="/contact">Contact</a><a href="https://buy.stripe.com/5kQcN50ex5NP2Hfd0w2B201" target="_blank" rel="noopener" data-tip>Buy me a coffee</a>
+    </nav>
+    <nav class="footer-col" aria-label="Legal"><h2 class="footer-h">Legal</h2>
+      <a href="/terms#affiliate">Affiliate disclosure</a><a href="/privacy">Privacy policy</a><a href="/privacy#cookies">Cookies</a><a href="/terms">Terms</a>
+      <button type="button" class="linklike" data-cookie-settings>Cookie settings</button>
+    </nav>
+  </div>
+  <p class="small muted disclosure-foot">Some links on this site are affiliate links. If you buy through them we may earn a small commission, at no extra cost to you. Commission never decides what we recommend, and some picks earn us nothing. As an Amazon Associate we earn from qualifying purchases. Prices shown are typical prices in euro, not live retailer prices: always check the retailer. Partner listings are paid and always labelled "Sponsored".</p>
+  <p class="small muted">© 2026 BuyOrBye · Run by Reinis Krumins, Co. Galway</p>
+</div></footer>
+<!-- /@footer -->
   <script src="/assets/common.js"></script>
+  <script src="/assets/engine.js"></script>
   <script src="/assets/home.js"></script>
 </body>
 </html>

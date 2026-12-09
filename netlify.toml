@@ -1,4 +1,5 @@
 [build]
+  command = "node tools/build-pages.mjs"
   publish = "public"
   functions = "netlify/functions"
 
