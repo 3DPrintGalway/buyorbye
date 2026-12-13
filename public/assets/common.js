@@ -130,6 +130,19 @@
     }
   }
 
+  // Cloudflare Web Analytics: cookieless and stores nothing on the device, so it
+  // loads for everyone without asking. Counts page views and traffic sources
+  // (including utm_ tags on links from Threads and other social posts).
+  function loadCookielessAnalytics(s) {
+    const token = String(s.cloudflareAnalyticsToken || '').trim();
+    if (!token || document.querySelector('script[data-cf-beacon]')) return;
+    const sc = document.createElement('script');
+    sc.defer = true;
+    sc.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    sc.setAttribute('data-cf-beacon', JSON.stringify({ token }));
+    document.head.appendChild(sc);
+  }
+
   function consentBanner(s) {
     if (!s.ga4Id && !s.metaPixelId) return; // nothing to consent to
     const choice = store.get('bob-consent');
@@ -176,6 +189,7 @@
         location.reload();
       }
     });
+    loadCookielessAnalytics(s);
     consentBanner(s);
   });
 

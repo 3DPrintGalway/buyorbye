@@ -1,5 +1,9 @@
 # Changelog
 
+## 13 December 2026
+
+- Cloudflare Web Analytics (cookieless): set `cloudflareAnalyticsToken` in `public/data/settings.json` to turn it on. Loads without the cookie banner because it sets no cookies. Privacy page updated.
+
 ## 2026-12-09: Phase 1 (commercial foundation)
 
 ### Added
