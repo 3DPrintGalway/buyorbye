@@ -13,6 +13,8 @@
   "stripeTipLink": "https://buy.stripe.com/5kQcN50ex5NP2Hfd0w2B201",
   "newsletterFormAction": "",
   "newsletterEmailField": "fields[email]",
+  "_cloudflareAnalyticsToken_help": "Cloudflare Web Analytics site token (Cloudflare dashboard > Analytics & Logs > Web Analytics > Add a site > copy the token from the snippet). Cookieless, so it loads without the cookie banner. Leave empty to turn it off.",
+  "cloudflareAnalyticsToken": "",
   "ga4Id": "",
   "metaPixelId": "",
   "tiktokUrl": "",
