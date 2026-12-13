@@ -71,7 +71,7 @@ function footer() {
     </nav>
   </div>
   <p class="small muted disclosure-foot">Some links on this site are affiliate links. If you buy through them we may earn a small commission, at no extra cost to you. Commission never decides what we recommend, and some picks earn us nothing. As an Amazon Associate we earn from qualifying purchases. Prices shown are typical prices in euro, not live retailer prices: always check the retailer. Partner listings are paid and always labelled "Sponsored".</p>
-  <p class="small muted">© ${new Date().getFullYear()} BuyOrBye · Run by ${esc(settings.legalName || '')}, ${esc(settings.tradingAddress || 'Ireland')}</p>
+  <p class="small muted">© ${new Date().getFullYear()} BuyOrBye · Made by RJK Studios</p>
 </div></footer>
 `;
 }
