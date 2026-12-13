@@ -14,7 +14,7 @@
   "newsletterFormAction": "",
   "newsletterEmailField": "fields[email]",
   "_cloudflareAnalyticsToken_help": "Cloudflare Web Analytics site token (Cloudflare dashboard > Analytics & Logs > Web Analytics > Add a site > copy the token from the snippet). Cookieless, so it loads without the cookie banner. Leave empty to turn it off.",
-  "cloudflareAnalyticsToken": "",
+  "cloudflareAnalyticsToken": "b5541a952c0e431abccc736f27fba7a0",
   "ga4Id": "",
   "metaPixelId": "",
   "tiktokUrl": "",
