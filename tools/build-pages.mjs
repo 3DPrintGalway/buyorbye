@@ -63,7 +63,7 @@ function footer() {
     </div>
     <nav class="footer-col" aria-label="Categories"><h2 class="footer-h">Categories</h2>${cats}</nav>
     <nav class="footer-col" aria-label="BuyOrBye"><h2 class="footer-h">BuyOrBye</h2>
-      <a href="/about">About</a><a href="/methodology">How we pick products</a><a href="/promote">Promote your product</a><a href="/contact">Contact</a>${tip}
+      <a href="/about">About</a><a href="/methodology">How we pick products</a><a href="/best-beginner-3d-printer-ireland">Beginner 3D printer guide</a><a href="/promote">Promote your product</a><a href="/contact">Contact</a>${tip}
     </nav>
     <nav class="footer-col" aria-label="Legal"><h2 class="footer-h">Legal</h2>
       <a href="/terms#affiliate">Affiliate disclosure</a><a href="/privacy">Privacy policy</a><a href="/privacy#cookies">Cookies</a><a href="/terms">Terms</a>

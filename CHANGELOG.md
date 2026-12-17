@@ -2,6 +2,7 @@
 
 ## 17 December 2026
 
+- New guide page: `/best-beginner-3d-printer-ireland`, linked from the footer and sitemap. Bambu Lab A1 and A1 mini now link to their product pages; A1 price updated.
 - Fixed 14 live Decathlon entries whose links returned "page not found". Three link straight to the product; the rest go to the matching category page until a direct address is confirmed.
 - Replaced the out-of-stock Arpenaz 10° sleeping bag with the Quechua Comfort 10°C. Updated Decathlon prices.
 
