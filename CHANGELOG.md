@@ -1,5 +1,10 @@
 # Changelog
 
+## 17 December 2026
+
+- Fixed 14 live Decathlon entries whose links returned "page not found". Three link straight to the product; the rest go to the matching category page until a direct address is confirmed.
+- Replaced the out-of-stock Arpenaz 10° sleeping bag with the Quechua Comfort 10°C. Updated Decathlon prices.
+
 ## 13 December 2026
 
 - Cloudflare Web Analytics (cookieless): set `cloudflareAnalyticsToken` in `public/data/settings.json` to turn it on. Loads without the cookie banner because it sets no cookies. Privacy page updated.
